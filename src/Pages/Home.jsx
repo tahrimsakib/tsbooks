@@ -4,7 +4,7 @@ import Layout from "../Layout/Layout";
 const Home = () => {
   return (
     <div>
-      <Layout></Layout>
+      <h1>i am home</h1>
     </div>
   );
 };

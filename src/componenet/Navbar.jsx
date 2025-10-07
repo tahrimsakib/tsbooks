@@ -2,6 +2,16 @@ import React from "react";
 import Theme from "./Theme";
 
 const Navbar = () => {
+  const links = (
+    <>
+      <li className="mr-4 cursor-pointer hover:bg-amber-400 hover:p-1 hover:rounded-xs text-[16px]">
+        Home
+      </li>
+      <li className="mr-4 cursor-pointer hover:bg-amber-400 hover:p-1 hover:rounded-xs text-[16px]">
+        About
+      </li>
+    </>
+  );
   return (
     <div>
       <div className="navbar bg-base-100 shadow-sm">
@@ -28,27 +38,13 @@ const Navbar = () => {
               tabIndex={0}
               className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow"
             >
-              <li>
-                <a>Home</a>
-              </li>
-             
-              <li>
-                <a>About</a>
-              </li>
+              {links}
             </ul>
           </div>
           <a className="btn btn-ghost text-xl">daisyUI</a>
         </div>
         <div className="navbar-center hidden lg:flex">
-          <ul className="menu menu-horizontal px-1">
-            <li>
-              <a> Home</a>
-            </li>
-           
-            <li>
-              <a> About</a>
-            </li>
-          </ul>
+          <ul className="menu menu-horizontal px-1">{links}</ul>
         </div>
         <div className="navbar-end">
           <a className="">
